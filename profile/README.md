@@ -1,49 +1,21 @@
-# Butunex GitHub Organization
+# Butunex
 
-At [Butunex], we focus on the Mind. 🧠
+Butunex is an umbrella for products that care for the mind: language, learning and mental well-being.
 
----
+## Products 🧩
 
-Welcome to the official GitHub organization of [Butunex].
-We are a hub for Neuro-Innovation,
-dedicated to bridging the gap between mental well-being and the cognitive journey of language learning.
+- **Mentalang**: "Think in the language." A phone-first web app for learning a new language in short daily
+  sessions of 5 to 15 minutes. The first Butunex product.
+- More products follow under the same umbrella.
 
----
+## Our aims 🧠
 
-# ✨ Our Philosophy
+These are the aims behind every Butunex product, not claims about any one of them:
 
-We believe that learning a language is not just about memorizing vocabulary — it's a mental and emotional journey.
-Traditional tools often ignore the "learner's state of mind." At [Butunex],
-we build technology that understands how you think, feel, and learn.
+- Language learning that follows how people think and feel, and lowers "language anxiety".
+- Tools that adapt to each learner's pace, so progress stays calm and honest.
+- Learning and mental well-being supported together, in the products to come.
 
----
+## Contact ✉️
 
-# 🚀 What We Do
-
-We are more than a software house.
-We develop holistic tools designed for personal growth through:
-
-- **Cognitive Integration**: Aligning language acquisition with neurological patterns.
-- **Mental Well-being**: Creating a supportive environment that reduces "language anxiety" and boosts confidence.
-- **Neuro-Innovation**: Leveraging data and AI to build tools that adapt to the individual user’s cognitive profile.
-
----
-
-# 🛠 Tech Stack & Innovation
-
-Our repositories focus on:
-
-- **Adaptive Learning Algorithms**: Systems that evolve based on user performance and emotional feedback.
-- **User-Centric Interfaces**: Focused on minimizing cognitive load and maximizing retention.
-- **Data Science**: Analyzing the intersection of mental health and educational progress.
-
----
-
-# 🌍 Impact
-
-By focusing on the *Mind*, we empower individuals to break down communication barriers while simultaneously nurturing
-their mental health.
-We aren't just building apps; we are building a more mindful way to grow.
-
-
-[Butunex]: https://www.linkedin.com/company/butunex/
+- LinkedIn: [Butunex](https://www.linkedin.com/company/butunex/)
