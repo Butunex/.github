@@ -1,4 +1,7 @@
-# Main repo for organization
+# Butunex `.github`: main repo for the organization
+
+The organization profile lives in [profile/README.md](profile/README.md). License: [LICENSE.md](LICENSE.md) (texts
+CC BY 4.0, configs MIT; the Butunex name and logo are not licensed).
 
 ---
 
