@@ -1,0 +1,6 @@
+id: main
+kind: component
+name: "main"
+tags: [tier, final]
+lane: Main
+description: "The organisation profile page: a push is visible at once. No release."

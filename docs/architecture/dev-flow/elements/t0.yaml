@@ -1,0 +1,6 @@
+id: t0
+kind: component
+name: "T0 commit"
+tags: [tier]
+lane: Commit
+description: "prek hooks (file checks, prettier); prek run --all-files (just q-check) is the whole gate. No CI."
