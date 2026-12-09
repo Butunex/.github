@@ -173,3 +173,5 @@ cython_debug/
 # [jet_brains_custom]-[END]
 
 compose.override.yaml
+
+.worktrees/
