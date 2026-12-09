@@ -1,0 +1,8 @@
+id: t4
+kind: component
+name: "T4 nightly: hooks and history scan"
+tags: [tier, final]
+lane: Nightly
+description: "nightly.yml, daily: the prek hooks on all files and a secret scan of the whole git history. Findings come back as new tasks."
+sources:
+  - { kind: file, ref: .github/workflows/nightly.yml }
