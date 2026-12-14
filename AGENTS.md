@@ -10,9 +10,10 @@ This repo follows the maintainer's `practices/dev-flow.md`. What runs at each st
 
 dev-flow: notes
 
-`dev-flow.toml` names the kind, the command of each tier and the version of the checker (`tierline`).
+`dev-flow.toml` names the kind, the command of each tier and the version of the checker (`tierline`). The `dev-flow`
+hook runs `tierline check`; `.github/workflows/dev-flow.yml` runs it again as the job `dev-flow`.
 
-- T0 commit: the prek commit hooks. T1 push: `prek run --all-files`, advisory. T2 landing: `just q-check` on the
+- T0 commit: the `prek` commit hooks. T1 push: `prek run --all-files`, advisory. T2 landing: `just q-check` on the
   branch merged with `origin/main`, run by the maintainer's ship command, which updates main. T3 after merge: none. T4
   nightly: `nightly.yml`, daily at 04:07 UTC and by hand (the hooks on all files, a secret scan of the whole history).
   A red T3 or T4 blocks a deploy and a release tag, never a landing.

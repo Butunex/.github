@@ -51,3 +51,13 @@ repos:
     hooks:
       - id: prettier
         files: \.(json|ya?ml|md)$
+
+  - repo: local
+    hooks:
+      - id: dev-flow
+        # The development flow is wired as dev-flow.toml and AGENTS.md say.
+        name: dev-flow
+        language: python
+        entry: tierline check
+        additional_dependencies: ["evocaslab-tierline==0.3.0"]
+        pass_filenames: false
