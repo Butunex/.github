@@ -1,0 +1,52 @@
+# needs.yaml: what this repo needs, by context.
+# contexts: run | develop | test | ci | release.  level: required | optional.  Never a secret value.
+# Text and shared files only: nothing is built or released; the gate is `prek run --all-files`.
+version: 1
+needs:
+  - {
+      kind: tool,
+      name: git,
+      contexts: [develop, ci],
+      level: required,
+      why: "version control",
+      check: command,
+      fix: install git,
+    }
+  - {
+      kind: tool,
+      name: prek,
+      min: "0.5.10",
+      contexts: [develop, ci],
+      level: required,
+      why: "runs the gate hooks (CI pins the same version)",
+      check: command,
+      fix: uv tool install prek,
+    }
+  - {
+      kind: tool,
+      name: uv,
+      contexts: [develop, ci],
+      level: required,
+      why: "installs prek; CI runs prek through uvx",
+      check: command,
+      fix: "install uv (https://docs.astral.sh/uv/)",
+    }
+  - {
+      kind: tool,
+      name: just,
+      contexts: [develop],
+      level: optional,
+      fallback: "run prek run --all-files",
+      why: "the q-check recipe",
+      check: command,
+      fix: uv tool install rust-just,
+    }
+  - {
+      kind: tool,
+      name: node,
+      contexts: [develop, ci],
+      level: required,
+      why: "prek runs the prettier hook on Node",
+      check: command,
+      fix: "install Node LTS (https://nodejs.org)",
+    }
