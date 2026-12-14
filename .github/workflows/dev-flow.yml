@@ -1,0 +1,26 @@
+# The development flow check (tierline) as its own job. No path filter: a required check must always report.
+# GitHub-hosted runner only; actions are pinned by full commit SHA; the token can only read.
+name: dev-flow
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions: {}
+
+jobs:
+  dev-flow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The diagram rule compares commit dates, so it needs the history.
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - name: Development flow
+        run: uvx prek@0.5.10 run dev-flow --all-files
