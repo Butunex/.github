@@ -3,4 +3,4 @@ kind: component
 name: "T0 commit"
 tags: [tier]
 lane: Commit
-description: "prek hooks (file checks, secret scan, prettier, needs.yaml and its README table, tierline's dev-flow check), pinned by commit SHA; prek run --all-files (just q-check) is the whole gate. CI runs only the dev-flow check (dev-flow.yml)."
+description: "prek hooks (file checks, secret scan, prettier, needs.yaml and its README table, tierline's dev-flow check), pinned by commit SHA; prek run --all-files (just q-check) is the whole gate. CI runs only the dev-flow check (dev-flow.yml). The `dev-flow` hook runs `tierline check` on the flow's wiring."
