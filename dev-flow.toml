@@ -1,6 +1,6 @@
 # This repo's development flow: its kind, the command of each tier and the version of the checker.
 kind = "notes" # text and shared files only: nothing is released
-tool = "0.4.0"
+tool = "0.5.0"
 
 [tiers]
 T0 = "git commit"
