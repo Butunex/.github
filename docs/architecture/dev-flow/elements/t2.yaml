@@ -3,6 +3,6 @@ kind: component
 name: "T2 landing"
 tags: [tier]
 lane: Land
-description: "just q-check on the branch merged with origin/main, run by the maintainer's ship command, which updates main."
+description: "just q-check on the branch merged with origin/main, run by the maintainer's ship command, which updates main. CI runs prek 0.6.1."
 sources:
   - { kind: file, ref: justfile }

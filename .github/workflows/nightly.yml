@@ -28,9 +28,9 @@ jobs:
           persist-credentials: false
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
       - name: Hooks
-        run: uvx prek@0.5.10 run --all-files --show-diff-on-failure
+        run: uvx prek@0.6.1 run --all-files --show-diff-on-failure
         env:
           # It rewrites hook revisions; updating them is not a nightly check.
           SKIP: pre-commit-update
       - name: Scan the whole history for secrets
-        run: uvx prek@0.5.10 run gitleaks-history --hook-stage manual --all-files
+        run: uvx prek@0.6.1 run gitleaks-history --hook-stage manual --all-files
