@@ -1,0 +1,33 @@
+# T2, on every pull request and push to `main`: the prek hooks on all files. No path filter: a required check must
+# always report. GitHub-hosted runner only; actions are pinned by full commit SHA; the token can only read.
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The diagram rule compares commit dates, so it needs the history.
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - name: Hooks
+        run: uvx prek@0.6.1 run --all-files --show-diff-on-failure
+        env:
+          # It rewrites hook revisions; updating them is not a gate check.
+          SKIP: pre-commit-update

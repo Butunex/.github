@@ -3,6 +3,7 @@ kind: component
 name: "T2 landing"
 tags: [tier]
 lane: Land
-description: "just q-check on the branch merged with origin/main, run by the maintainer's ship command, which updates main. CI runs prek 0.6.1."
+description: "The gate job of check.yml runs the prek hooks on all files on the pull request; main requires it. The maintainer's ship command lands through that pull request."
 sources:
   - { kind: file, ref: justfile }
+  - { kind: file, ref: .github/workflows/check.yml }
