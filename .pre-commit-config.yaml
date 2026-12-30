@@ -48,7 +48,7 @@ repos:
         stages: [manual]
 
   - repo: https://github.com/JoC0de/pre-commit-prettier
-    rev: abb9ff2453b0c44257709481bde7cea2cb156c1b # frozen: v3.10.2
+    rev: a7cb27ee050ce50cce7ae6e472c180815604e19d # frozen: v3.10.3
     hooks:
       - id: prettier
         files: \.(json|ya?ml|md)$
